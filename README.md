@@ -39,7 +39,6 @@
 |---|---|
 | [Igreja na Mão](https://igrejanamao.com.br) | SaaS de gestão para igrejas: membros, dízimos e escalas |
 | [Lattes ID.IA](https://lattesidia.com.br) | SaaS de análise de planilhas e documentos com IA |
-| [HeyZiv](https://heyziv.com) | Assistente de IA por chat (PT/EN) com planos via PIX |
 | [Sócio CNPJ](https://sociocnpj.com) | Portal de dados públicos de empresas, ~38M de URLs indexáveis |
 | [querfalarcomigo](https://querfalarcomigo.tech) | API de WhatsApp multi-instância |
 | [Aldeia Zen](https://agendaraldeiazen.com.br) | Sistema de agendamento com avisos por WhatsApp |
