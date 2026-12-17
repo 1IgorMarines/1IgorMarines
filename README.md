@@ -7,7 +7,7 @@
   <a href="mailto:igor.marines25@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=flat&logo=gmail&logoColor=white" alt="E-mail" /></a>
 </p>
 
-**Desenvolvedor Full Stack** em São Paulo. Cuido do ciclo inteiro de uma aplicação: frontend, backend, banco de dados, infraestrutura, deploy e estabilidade em produção. Hoje construo produtos **SaaS com inteligência artificial**, pagamentos via PIX e integrações com WhatsApp.
+**Desenvolvedor Full Stack** em São Paulo e fundador da **[Granks](https://www.granks.com.br)**, empresa de engenharia digital e software sob medida. Cuido do ciclo inteiro de uma aplicação: frontend, backend, banco de dados, infraestrutura, deploy e estabilidade em produção. Hoje construo produtos **SaaS com inteligência artificial**, pagamentos via PIX e integrações com WhatsApp.
 
 ## 🛠️ Tecnologias
 
@@ -37,6 +37,7 @@
 
 | Projeto | O que é |
 |---|---|
+| [Granks](https://www.granks.com.br) | Minha empresa: software sob medida, ERPs, sites, MVPs e automação |
 | [Igreja na Mão](https://igrejanamao.com.br) | SaaS de gestão para igrejas: membros, dízimos e escalas |
 | [Lattes ID.IA](https://lattesidia.com.br) | SaaS de análise de planilhas e documentos com IA |
 | [Sócio CNPJ](https://sociocnpj.com) | Portal de dados públicos de empresas, ~38M de URLs indexáveis |
